@@ -169,10 +169,12 @@ sahayak-ai/
 ### 1. Launch FastAPI Backend
 ```bash
 # Navigate to project root
-cd /home/user/Desktop/PROJECTS/AccessIt
+cd Sahayak-AI
 
 # Start backend using the virtual environment
+python -m venv backend/venv
 source backend/venv/bin/activate
+pip install -r requirements.txt
 uvicorn backend.main:app --host 0.0.0.0 --port 8000 --reload
 ```
 Test health check:
@@ -185,7 +187,7 @@ curl http://127.0.0.1:8000/api/v1/health
 cd mobile
 
 # Ensure Flutter is in your PATH
-export PATH=/home/user/development/flutter/bin:$PATH
+# Add your local Flutter SDK bin directory to PATH if needed
 
 # Run tests
 flutter test
@@ -208,4 +210,4 @@ flutter run -d chrome
 
 ## 📜 Licenses & Attribution
 
-Sahayak AI is licensed under the **MIT License**. Third-party components adapted from audited repositories (`VisualAid`, `ISL-Interpreter`, `SightBuddy`, `SightAssist`) are credited under their respective MIT/Apache-2.0 licenses in [`THIRD_PARTY_LICENSES.md`](file:///home/user/Desktop/PROJECTS/AccessIt/THIRD_PARTY_LICENSES.md).
+Sahayak AI is licensed under the **MIT License**. Third-party components adapted from audited repositories (`VisualAid`, `ISL-Interpreter`, `SightBuddy`, `SightAssist`) are credited under their respective MIT/Apache-2.0 licenses in [`THIRD_PARTY_LICENSES.md`](THIRD_PARTY_LICENSES.md).
